@@ -1,4 +1,7 @@
 # apnacollege-demo
 this is my first git repo
 <br>
-author-fatima gori
+#Student
+fatima gori
+Sigma -batch
+
